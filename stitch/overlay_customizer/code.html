@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#ff61f8",
+              "primary-fixed": "#2ff801",
+              "tertiary-container": "#fe00fe",
+              "on-secondary": "#004d57",
+              "on-error-container": "#ffd2c8",
+              "on-primary": "#0d6100",
+              "on-tertiary-fixed": "#320032",
+              "on-secondary-fixed": "#003a42",
+              "surface-dim": "#0b0e14",
+              "on-error": "#450900",
+              "on-primary-fixed-variant": "#0d6200",
+              "tertiary-fixed": "#ff81f5",
+              "on-tertiary-fixed-variant": "#6a006a",
+              "on-primary-fixed": "#064200",
+              "surface-container-lowest": "#000000",
+              "on-surface": "#ecedf6",
+              "on-background": "#ecedf6",
+              "inverse-surface": "#f9f9ff",
+              "surface-tint": "#8eff71",
+              "secondary-fixed": "#26e6ff",
+              "secondary-fixed-dim": "#00d7f0",
+              "surface-container": "#161a21",
+              "outline": "#73757d",
+              "primary-dim": "#2be800",
+              "surface-container-low": "#10131a",
+              "on-secondary-container": "#e8fbff",
+              "inverse-on-surface": "#52555c",
+              "secondary-dim": "#00d4ec",
+              "surface-container-high": "#1c2028",
+              "on-tertiary-container": "#230023",
+              "primary-container": "#2ff801",
+              "primary": "#8eff71",
+              "secondary": "#00e3fd",
+              "on-surface-variant": "#a9abb3",
+              "primary-fixed-dim": "#2be800",
+              "error-dim": "#d53d18",
+              "surface-variant": "#22262f",
+              "background": "#0b0e14",
+              "on-secondary-fixed-variant": "#005964",
+              "surface": "#0b0e14",
+              "tertiary": "#ff51fa",
+              "on-tertiary": "#400040",
+              "error-container": "#b92902",
+              "surface-bright": "#282c36",
+              "outline-variant": "#45484f",
+              "tertiary-dim": "#ff51fa",
+              "error": "#ff7351",
+              "secondary-container": "#006875",
+              "inverse-primary": "#106f00",
+              "surface-container-highest": "#22262f",
+              "on-primary-container": "#0b5800"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .kinetic-glow {
+            box-shadow: 0 0 20px rgba(142, 255, 113, 0.15);
+        }
+        .hud-border-glow {
+            border-bottom: 2px solid #8eff71;
+            box-shadow: 0 4px 12px -2px rgba(142, 255, 113, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary selection:text-on-primary min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#0b0e14] dark:bg-[#0b0e14] border-b border-[#39FF14]/10 shadow-[0_0_20px_rgba(57,255,20,0.05)] docked full-width top-0 z-50">
+<div class="flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#39FF14]">sensors</span>
+<h1 class="text-xl font-bold text-[#39FF14] tracking-tighter font-['Space_Grotesk'] uppercase tracking-[0.1em]">GAMEPULSE</h1>
+</div>
+<div class="h-8 w-8 rounded-full overflow-hidden border border-primary/20">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Cyberpunk style gamer profile avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBttK0CvJkGRjiN0dEc5JeTLL5gpqSxSkpJOjNdWLh3ZaRumtgdBtTcYi5y42WPEkG9xQ-TiH0UYIkY7HWURhniykp6ToRWWT25_c6CnQuHvPzpzfjPeBOsNA4g_qkDncTo6jUQJMgUQpLkbMLwTBSL6O9FE-83INwnbwz2dk0s_Uxnyck84RIa33CsgJKB7jMjRf63lWPAstv1wyARye5qMk_qhQuqnGdtYpas53WxT5DrbKrf0-luWo6WTS4CIX-ErX882PFgdn0j"/>
+</div>
+</div>
+</header>
+<main class="max-w-4xl mx-auto px-6 pt-8 space-y-10">
+<!-- Live Preview Section -->
+<section class="space-y-4">
+<div class="flex justify-between items-end">
+<span class="font-label text-[10px] tracking-widest text-primary/60 uppercase">Live Simulation</span>
+<span class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase">Status: Active</span>
+</div>
+<div class="relative h-48 w-full bg-surface-container-low rounded-xl flex items-center justify-center overflow-hidden group">
+<!-- Background visual to simulate a game -->
+<div class="absolute inset-0 opacity-20 grayscale">
+<img alt="Game Background" class="w-full h-full object-cover" data-alt="Abstract dark gaming setup background texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGH9WhmbXqoLV_K00b7L20QN5f90CUoKN-9tm-6ERjH10gSY059r1WOivaEs-wwN8LjCIz9ilxa-3-pvlHFSNCk2cZnOmrMW9mTXTcaUTOcsUQKcOcE1aQQjqznrnk2zaKgu-IX1IywXNaJmzasmrgucYRvqTCiq2-tPadnmfEBlcl8H0d1PpIAJaIX4gNYJD3Ajh1H__NBl1jFLzEWgSbf0Cpxb05139s1u1O2fqjQuGqLyGE17Qq3phvIE_X9qmJY2u5jmAWvD5E"/>
+</div>
+<!-- Floating Overlay Preview -->
+<div class="relative z-10 bg-surface-container/90 backdrop-blur-md px-6 py-3 rounded-lg kinetic-glow border-l-2 border-primary flex items-center gap-8 transition-all duration-300">
+<div class="flex flex-col">
+<span class="font-label text-[9px] text-primary tracking-tighter uppercase opacity-70">FPS</span>
+<span class="font-headline text-2xl font-bold leading-none tracking-tight">144</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-[9px] text-secondary tracking-tighter uppercase opacity-70">GPU TEMP</span>
+<span class="font-headline text-2xl font-bold leading-none tracking-tight">64<span class="text-sm">°C</span></span>
+</div>
+<div class="flex flex-col">
+<span class="font-label text-[9px] text-tertiary tracking-tighter uppercase opacity-70">CPU LOAD</span>
+<div class="flex items-end gap-1">
+<span class="font-headline text-2xl font-bold leading-none tracking-tight">32<span class="text-sm">%</span></span>
+<div class="flex gap-0.5 h-4 items-end mb-0.5">
+<div class="w-1 h-1 bg-tertiary"></div>
+<div class="w-1 h-2 bg-tertiary"></div>
+<div class="w-1 h-3 bg-tertiary opacity-30"></div>
+<div class="w-1 h-1.5 bg-tertiary opacity-30"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute bottom-4 left-4 font-label text-[9px] text-on-surface/20">PREVIEW_CHASSIS_V2.0</div>
+</div>
+</section>
+<!-- Customizer Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Layout & Size (Asymmetric Column) -->
+<div class="md:col-span-7 space-y-6">
+<!-- Layout Selection -->
+<div class="bg-surface-container p-6 rounded-xl border-l-2 border-secondary/20">
+<h3 class="font-label text-xs tracking-[0.2em] text-on-surface-variant uppercase mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">dashboard_customize</span> Layout Configuration
+                    </h3>
+<div class="grid grid-cols-3 gap-4">
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-high border-b-2 border-secondary text-on-surface transition-all">
+<span class="material-symbols-outlined mb-2">view_column</span>
+<span class="font-label text-[10px] tracking-widest">HORIZONTAL</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant transition-all">
+<span class="material-symbols-outlined mb-2">view_agenda</span>
+<span class="font-label text-[10px] tracking-widest">VERTICAL</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant transition-all">
+<span class="material-symbols-outlined mb-2">view_compact</span>
+<span class="font-label text-[10px] tracking-widest">COMPACT</span>
+</button>
+</div>
+</div>
+<!-- Size Adjustment -->
+<div class="bg-surface-container p-6 rounded-xl border-l-2 border-primary/20">
+<h3 class="font-label text-xs tracking-[0.2em] text-on-surface-variant uppercase mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">aspect_ratio</span> Dynamic Scaling
+                    </h3>
+<div class="flex items-center justify-between gap-4">
+<div class="flex-1 h-1 bg-surface-variant relative">
+<div class="absolute inset-y-0 left-0 w-1/2 bg-primary"></div>
+<div class="absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 w-4 h-4 bg-primary-container rounded-full shadow-[0_0_10px_rgba(47,248,1,0.5)] cursor-pointer"></div>
+</div>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-surface-container-lowest font-label text-[10px] text-on-surface-variant">SMALL</span>
+<span class="px-3 py-1 bg-primary text-on-primary font-label text-[10px] font-bold">MEDIUM</span>
+<span class="px-3 py-1 bg-surface-container-lowest font-label text-[10px] text-on-surface-variant">LARGE</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Visual Styling Column -->
+<div class="md:col-span-5 space-y-6">
+<!-- Color Presets -->
+<div class="bg-surface-container p-6 rounded-xl border-l-2 border-tertiary/20 h-full">
+<h3 class="font-label text-xs tracking-[0.2em] text-on-surface-variant uppercase mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">palette</span> Color Engine
+                    </h3>
+<div class="space-y-4">
+<button class="w-full flex items-center justify-between p-3 bg-surface-container-high rounded border border-primary/20">
+<span class="font-label text-[11px] tracking-widest text-primary">NEON GREEN</span>
+<div class="w-4 h-4 bg-primary shadow-[0_0_8px_#8eff71]"></div>
+</button>
+<button class="w-full flex items-center justify-between p-3 bg-surface-container-low hover:bg-surface-container-high transition-colors rounded">
+<span class="font-label text-[11px] tracking-widest text-on-surface-variant">ELECTRIC BLUE</span>
+<div class="w-4 h-4 bg-secondary"></div>
+</button>
+<button class="w-full flex items-center justify-between p-3 bg-surface-container-low hover:bg-surface-container-high transition-colors rounded">
+<span class="font-label text-[11px] tracking-widest text-on-surface-variant">RGB GRADIENT</span>
+<div class="w-4 h-4 bg-gradient-to-tr from-primary via-secondary to-tertiary"></div>
+</button>
+</div>
+<!-- Opacity Slider -->
+<div class="mt-8">
+<div class="flex justify-between mb-3">
+<label class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase">Opacity</label>
+<span class="font-label text-[10px] text-primary">90%</span>
+</div>
+<input class="w-full h-1 bg-surface-variant accent-primary appearance-none cursor-pointer rounded-lg" type="range"/>
+</div>
+</div>
+</div>
+</div>
+<!-- Call to Action -->
+<div class="flex justify-end gap-4 pb-12">
+<button class="px-8 py-3 bg-surface-container-high text-on-surface font-label text-xs tracking-[0.2em] font-bold hover:bg-surface-variant transition-colors uppercase">
+                Reset Defaults
+            </button>
+<button class="px-8 py-3 bg-gradient-to-r from-primary to-primary-container text-on-primary font-label text-xs tracking-[0.2em] font-extrabold shadow-[0_0_20px_rgba(47,248,1,0.3)] hover:brightness-110 transition-all active:scale-95 uppercase">
+                Apply Changes
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 bg-[#10131a]/95 backdrop-blur-xl flex justify-around items-center px-4 pb-safe border-t border-[#39FF14]/10 shadow-[0_-4px_24px_rgba(0,0,0,0.4)] z-50">
+<!-- HOME -->
+<a class="flex flex-col items-center justify-center text-[#ecedf6]/40 hover:text-[#39FF14]/80 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest">HOME</span>
+</a>
+<!-- STATS -->
+<a class="flex flex-col items-center justify-center text-[#ecedf6]/40 hover:text-[#39FF14]/80 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest">STATS</span>
+</a>
+<!-- OVERLAY (Active) -->
+<a class="flex flex-col items-center justify-center text-[#39FF14] relative after:content-[''] after:absolute after:-bottom-1 after:w-1 after:h-1 after:bg-[#39FF14] after:rounded-full transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined">layers</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest">OVERLAY</span>
+</a>
+<!-- SETTINGS -->
+<a class="flex flex-col items-center justify-center text-[#ecedf6]/40 hover:text-[#39FF14]/80 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest">SETTINGS</span>
+</a>
+</nav>
+</body></html>

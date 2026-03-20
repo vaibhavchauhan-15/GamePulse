@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GamePulse Stats &amp; Profiles</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#ff61f8",
+              "primary-fixed": "#2ff801",
+              "tertiary-container": "#fe00fe",
+              "on-secondary": "#004d57",
+              "on-error-container": "#ffd2c8",
+              "on-primary": "#0d6100",
+              "on-tertiary-fixed": "#320032",
+              "on-secondary-fixed": "#003a42",
+              "surface-dim": "#0b0e14",
+              "on-error": "#450900",
+              "on-primary-fixed-variant": "#0d6200",
+              "tertiary-fixed": "#ff81f5",
+              "on-tertiary-fixed-variant": "#6a006a",
+              "on-primary-fixed": "#064200",
+              "surface-container-lowest": "#000000",
+              "on-surface": "#ecedf6",
+              "on-background": "#ecedf6",
+              "inverse-surface": "#f9f9ff",
+              "surface-tint": "#8eff71",
+              "secondary-fixed": "#26e6ff",
+              "secondary-fixed-dim": "#00d7f0",
+              "surface-container": "#161a21",
+              "outline": "#73757d",
+              "primary-dim": "#2be800",
+              "surface-container-low": "#10131a",
+              "on-secondary-container": "#e8fbff",
+              "inverse-on-surface": "#52555c",
+              "secondary-dim": "#00d4ec",
+              "surface-container-high": "#1c2028",
+              "on-tertiary-container": "#230023",
+              "primary-container": "#2ff801",
+              "primary": "#8eff71",
+              "secondary": "#00e3fd",
+              "on-surface-variant": "#a9abb3",
+              "primary-fixed-dim": "#2be800",
+              "error-dim": "#d53d18",
+              "surface-variant": "#22262f",
+              "background": "#0b0e14",
+              "on-secondary-fixed-variant": "#005964",
+              "surface": "#0b0e14",
+              "tertiary": "#ff51fa",
+              "on-tertiary": "#400040",
+              "error-container": "#b92902",
+              "surface-bright": "#282c36",
+              "outline-variant": "#45484f",
+              "tertiary-dim": "#ff51fa",
+              "error": "#ff7351",
+              "secondary-container": "#006875",
+              "inverse-primary": "#106f00",
+              "surface-container-highest": "#22262f",
+              "on-primary-container": "#0b5800"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        background-color: #0b0e14;
+        color: #ecedf6;
+        font-family: 'Manrope', sans-serif;
+      }
+      .kinetic-glass {
+        background: rgba(34, 38, 47, 0.6);
+        backdrop-filter: blur(20px);
+      }
+      .neon-glow {
+        box-shadow: 0 0 20px rgba(57, 255, 20, 0.05);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#0b0e14] dark:bg-[#0b0e14] flex justify-between items-center w-full px-6 py-4 docked full-width top-0 border-b border-[#39FF14]/10 shadow-[0_0_20px_rgba(57,255,20,0.05)] z-50 sticky">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#39FF14]" data-icon="sensors">sensors</span>
+<h1 class="text-xl font-bold text-[#39FF14] tracking-tighter font-['Space_Grotesk'] uppercase tracking-[0.1em]">GAMEPULSE</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest border border-primary/20 flex items-center justify-center overflow-hidden">
+<img alt="User Profile" data-alt="Cyberpunk gamer avatar profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFr5dVrorWSLTHplfA6yb-ztLh7U2m7kF7407XmPpwmavQB7EdwaipAgx9ypb0d-uIcUXZkyVokVEyq8Tn2qpp0YorVQrOzju7FvYmgcuWjC8iHe5UDiAPwgSLwWwgM5EwG7HETMo7cT1SVtyPE6I0ht9IMqy5NWy1jYuIxHK31ShTAubMMAZkkNLAq19noApcqqKTLsUrnYO-KrJJkCZdvqpLe_QZ981Uu4u3rE2pKvX5rEU6JsKxGTqbN9FplLvdo22TX7a8jyDZ"/>
+</div>
+</div>
+</header>
+<main class="px-6 pt-8 max-w-4xl mx-auto space-y-12">
+<!-- Performance HUD Metrics Section -->
+<section>
+<div class="flex items-end justify-between mb-8">
+<div>
+<span class="font-label text-xs uppercase tracking-[0.2em] text-primary/60">Telemetry Control</span>
+<h2 class="font-headline text-3xl font-bold tracking-tight">ACTIVE METRICS</h2>
+</div>
+<div class="h-px flex-grow bg-outline-variant/15 mx-6 mb-2"></div>
+<span class="font-label text-xs text-secondary font-bold">6 SENSORS ONLINE</span>
+</div>
+<!-- Bento Grid Toggles -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- FPS Toggle -->
+<div class="bg-surface-container p-5 rounded-lg border-l-2 border-primary group hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="speed">speed</span>
+<div class="w-10 h-5 bg-primary/20 rounded-full relative flex items-center px-1">
+<div class="w-3 h-3 bg-primary rounded-full absolute right-1 shadow-[0_0_8px_#8eff71]"></div>
+</div>
+</div>
+<p class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase mb-1">Refresh Rate</p>
+<h3 class="font-headline text-xl font-bold">FPS COUNTER</h3>
+</div>
+<!-- CPU Toggle -->
+<div class="bg-surface-container p-5 rounded-lg border-l-2 border-primary/20 group hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="memory">memory</span>
+<div class="w-10 h-5 bg-surface-variant rounded-full relative flex items-center px-1">
+<div class="w-3 h-3 bg-on-surface-variant rounded-full absolute left-1"></div>
+</div>
+</div>
+<p class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase mb-1">Processor Load</p>
+<h3 class="font-headline text-xl font-bold">CPU USAGE</h3>
+</div>
+<!-- GPU Toggle -->
+<div class="bg-surface-container p-5 rounded-lg border-l-2 border-primary group hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="developer_board">developer_board</span>
+<div class="w-10 h-5 bg-primary/20 rounded-full relative flex items-center px-1">
+<div class="w-3 h-3 bg-primary rounded-full absolute right-1 shadow-[0_0_8px_#8eff71]"></div>
+</div>
+</div>
+<p class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase mb-1">Graphics Engine</p>
+<h3 class="font-headline text-xl font-bold">GPU THERMALS</h3>
+</div>
+<!-- RAM Toggle -->
+<div class="bg-surface-container p-5 rounded-lg border-l-2 border-primary/20 group hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="memory_alt">memory_alt</span>
+<div class="w-10 h-5 bg-surface-variant rounded-full relative flex items-center px-1">
+<div class="w-3 h-3 bg-on-surface-variant rounded-full absolute left-1"></div>
+</div>
+</div>
+<p class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase mb-1">Memory Allocation</p>
+<h3 class="font-headline text-xl font-bold">RAM STATUS</h3>
+</div>
+<!-- Battery Toggle -->
+<div class="bg-surface-container p-5 rounded-lg border-l-2 border-secondary group hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-secondary" data-icon="battery_charging_full">battery_charging_full</span>
+<div class="w-10 h-5 bg-secondary/20 rounded-full relative flex items-center px-1">
+<div class="w-3 h-3 bg-secondary rounded-full absolute right-1 shadow-[0_0_8px_#00e3fd]"></div>
+</div>
+</div>
+<p class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase mb-1">Power Consumption</p>
+<h3 class="font-headline text-xl font-bold">BATTERY LIFE</h3>
+</div>
+<!-- Ping Toggle -->
+<div class="bg-surface-container p-5 rounded-lg border-l-2 border-tertiary group hover:bg-surface-container-high transition-colors cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-tertiary" data-icon="network_check">network_check</span>
+<div class="w-10 h-5 bg-tertiary/20 rounded-full relative flex items-center px-1">
+<div class="w-3 h-3 bg-tertiary rounded-full absolute right-1 shadow-[0_0_8px_#ff51fa]"></div>
+</div>
+</div>
+<p class="font-label text-[10px] tracking-widest text-on-surface-variant uppercase mb-1">Network Latency</p>
+<h3 class="font-headline text-xl font-bold">PING / JITTER</h3>
+</div>
+</div>
+</section>
+<!-- Saved Profiles Section -->
+<section>
+<div class="flex items-end justify-between mb-8">
+<div>
+<span class="font-label text-xs uppercase tracking-[0.2em] text-primary/60">Configuration Presets</span>
+<h2 class="font-headline text-3xl font-bold tracking-tight">SAVED PROFILES</h2>
+</div>
+</div>
+<div class="space-y-4">
+<!-- Profile: Competitive -->
+<div class="flex items-center p-6 bg-surface-container-low rounded-lg border-l-4 border-primary/40 hover:bg-surface-container transition-all cursor-pointer group">
+<div class="mr-6 bg-primary-container/10 p-3 rounded-md">
+<span class="material-symbols-outlined text-primary" data-icon="military_tech">military_tech</span>
+</div>
+<div class="flex-grow">
+<h4 class="font-headline text-lg font-bold">Competitive</h4>
+<p class="text-sm text-on-surface-variant font-body">Minimal distraction. FPS &amp; Ping only.</p>
+</div>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-surface-variant text-[9px] font-label font-bold rounded uppercase tracking-tighter">fps</span>
+<span class="px-2 py-1 bg-surface-variant text-[9px] font-label font-bold rounded uppercase tracking-tighter">ping</span>
+</div>
+<span class="material-symbols-outlined ml-6 text-on-surface/20 group-hover:text-primary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Profile: Debug -->
+<div class="flex items-center p-6 bg-surface-container-low rounded-lg border-l-4 border-secondary hover:bg-surface-container transition-all cursor-pointer group shadow-[inset_0_0_20px_rgba(0,227,253,0.05)]">
+<div class="mr-6 bg-secondary-container/10 p-3 rounded-md">
+<span class="material-symbols-outlined text-secondary" data-icon="terminal">terminal</span>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-2">
+<h4 class="font-headline text-lg font-bold">Debug</h4>
+<span class="text-[9px] bg-secondary/20 text-secondary px-1.5 py-0.5 rounded font-bold uppercase tracking-widest">Active</span>
+</div>
+<p class="text-sm text-on-surface-variant font-body">Full telemetry. All metrics visible.</p>
+</div>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-surface-variant text-[9px] font-label font-bold rounded uppercase tracking-tighter">all sensors</span>
+</div>
+<span class="material-symbols-outlined ml-6 text-secondary" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Profile: Battery Saver -->
+<div class="flex items-center p-6 bg-surface-container-low rounded-lg border-l-4 border-tertiary/40 hover:bg-surface-container transition-all cursor-pointer group">
+<div class="mr-6 bg-tertiary-container/10 p-3 rounded-md">
+<span class="material-symbols-outlined text-tertiary" data-icon="eco">eco</span>
+</div>
+<div class="flex-grow">
+<h4 class="font-headline text-lg font-bold">Battery Saver</h4>
+<p class="text-sm text-on-surface-variant font-body">Power optimized. Battery stats prioritize.</p>
+</div>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-surface-variant text-[9px] font-label font-bold rounded uppercase tracking-tighter">battery</span>
+</div>
+<span class="material-symbols-outlined ml-6 text-on-surface/20 group-hover:text-tertiary transition-colors" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- Dynamic Visualization Placeholder -->
+<section class="p-8 bg-surface-container-lowest border border-primary/5 rounded-xl relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<img alt="HUD Grid" class="w-full h-full object-cover" data-alt="Abstract digital hud grid pattern with neon lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0AySC7vG2IoKddB9RmWMfhAHwnn5sQDolsMIVC-zIIWbOCWMmWRUPQYxsF4OuLW5yXyd3cJtiXcgLwr7nIs8LagTMFs8XtJGiegxYD1S0K0RIC0MuWTzRUScIDj0vHuIW_VBf7BsTCtZEzjNG126EGOJQ5FUnN8_hFah5jHqE2ugbBKvICWIx97JFSnTFxgI-U9ssAErRzI8ajXcXjFKE5BYYwuYo_B_x_YkatRAXGIu3qjcobiKvkTgEBBNHswYYmaThm6-Ry8QM"/>
+</div>
+<div class="relative z-10 flex flex-col items-center justify-center py-12 text-center">
+<span class="material-symbols-outlined text-primary mb-4 scale-150" data-icon="analytics">analytics</span>
+<h3 class="font-headline text-xl font-bold mb-2">TELEMETRY PREVIEW</h3>
+<p class="text-on-surface-variant text-sm max-w-xs font-body">Select a profile above to preview how the kinetic HUD will render on your primary display.</p>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-[#10131a]/95 backdrop-blur-xl fixed bottom-0 w-full z-50 rounded-t-none border-t border-[#39FF14]/10 shadow-[0_-4px_24px_rgba(0,0,0,0.4)] h-20 flex justify-around items-center px-4 pb-safe">
+<!-- HOME -->
+<div class="flex flex-col items-center justify-center text-[#ecedf6]/40 hover:text-[#39FF14]/80 transition-transform active:scale-90 cursor-pointer">
+<span class="material-symbols-outlined text-2xl" data-icon="grid_view">grid_view</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest mt-1">HOME</span>
+</div>
+<!-- STATS (ACTIVE) -->
+<div class="flex flex-col items-center justify-center text-[#39FF14] relative after:content-[''] after:absolute after:-bottom-1 after:w-1 after:h-1 after:bg-[#39FF14] after:rounded-full transition-transform active:scale-90 cursor-pointer">
+<span class="material-symbols-outlined text-2xl" data-icon="insights" style="font-variation-settings: 'FILL' 1;">insights</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest mt-1">STATS</span>
+</div>
+<!-- OVERLAY -->
+<div class="flex flex-col items-center justify-center text-[#ecedf6]/40 hover:text-[#39FF14]/80 transition-transform active:scale-90 cursor-pointer">
+<span class="material-symbols-outlined text-2xl" data-icon="layers">layers</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest mt-1">OVERLAY</span>
+</div>
+<!-- SETTINGS -->
+<div class="flex flex-col items-center justify-center text-[#ecedf6]/40 hover:text-[#39FF14]/80 transition-transform active:scale-90 cursor-pointer">
+<span class="material-symbols-outlined text-2xl" data-icon="settings">settings</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-bold tracking-widest mt-1">SETTINGS</span>
+</div>
+</nav>
+</body></html>
