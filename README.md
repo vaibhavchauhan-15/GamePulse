@@ -6,17 +6,28 @@ The app is built with Kotlin + Jetpack Compose and targets modern Android versio
 
 ## UI Preview
 
-### Home
-![GamePulse Home](app/asset/imagepages/home.png)
-
-### Stats
-![GamePulse Stats](app/asset/imagepages/stats.png)
-
-### Overlay
-![GamePulse Overlay](app/asset/imagepages/overlay.png)
-
-### Settings
-![GamePulse Settings](app/asset/imagepages/setting.png)
+<table width="100%" style="table-layout: fixed;">
+  <tr>
+    <td width="50%" align="center">
+      <b>Home</b><br/>
+      <img src="app/asset/imagepages/home.png" alt="GamePulse Home" width="160" />
+    </td>
+    <td width="50%" align="center">
+      <b>Stats</b><br/>
+      <img src="app/asset/imagepages/stats.png" alt="GamePulse Stats" width="160" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>Overlay</b><br/>
+      <img src="app/asset/imagepages/overlay.png" alt="GamePulse Overlay" width="160" />
+    </td>
+    <td width="50%" align="center">
+      <b>Settings</b><br/>
+      <img src="app/asset/imagepages/setting.png" alt="GamePulse Settings" width="160" />
+    </td>
+  </tr>
+</table>
 
 ## Core Capabilities
 
