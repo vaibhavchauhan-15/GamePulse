@@ -8,23 +8,39 @@ The app is built with Kotlin + Jetpack Compose and targets modern Android versio
 
 <table width="100%" style="table-layout: fixed;">
   <tr>
-    <td width="50%" align="center">
-      <b>Home</b><br/>
-      <img src="app/asset/imagepages/home.png" alt="GamePulse Home" width="160" />
+    <td width="35%" align="center" valign="top">
+      <img src="app/asset/imagepages/home.png" alt="GamePulse Home" width="120" />
     </td>
-    <td width="50%" align="center">
-      <b>Stats</b><br/>
-      <img src="app/asset/imagepages/stats.png" alt="GamePulse Stats" width="160" />
+    <td width="65%" valign="top">
+      <b>Home</b><br/>
+      Primary control center with overlay start/stop, live metric cards, and quick gaming actions.
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center">
-      <b>Overlay</b><br/>
-      <img src="app/asset/imagepages/overlay.png" alt="GamePulse Overlay" width="160" />
+    <td width="35%" align="center" valign="top">
+      <img src="app/asset/imagepages/stats.png" alt="GamePulse Stats" width="120" />
     </td>
-    <td width="50%" align="center">
+    <td width="65%" valign="top">
+      <b>Stats</b><br/>
+      Metric toggles, sensor status, and profile presets for competitive, debug, and battery-focused modes.
+    </td>
+  </tr>
+  <tr>
+    <td width="35%" align="center" valign="top">
+      <img src="app/asset/imagepages/overlay.png" alt="GamePulse Overlay" width="120" />
+    </td>
+    <td width="65%" valign="top">
+      <b>Overlay</b><br/>
+      Live preview to adjust layout, density, color engine, and opacity before applying HUD changes.
+    </td>
+  </tr>
+  <tr>
+    <td width="35%" align="center" valign="top">
+      <img src="app/asset/imagepages/setting.png" alt="GamePulse Settings" width="120" />
+    </td>
+    <td width="65%" valign="top">
       <b>Settings</b><br/>
-      <img src="app/asset/imagepages/setting.png" alt="GamePulse Settings" width="160" />
+      Permission shortcuts, telemetry refresh control, and access to legal and open source information.
     </td>
   </tr>
 </table>
